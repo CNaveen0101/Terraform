@@ -1,4 +1,4 @@
-resource "aws_instance" "myrefinstance" {
+resource "aws_instance" "mystageinstance" {
   ami = var.ami
   instance_type = var.instance_type
   key_name = var.key_name
