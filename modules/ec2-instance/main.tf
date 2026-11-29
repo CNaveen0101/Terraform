@@ -6,6 +6,6 @@ resource "aws_instance" "myrefinstance" {
   vpc_security_group_ids = var.vpc_security_group_ids
 
   tags = {
-    Name = "MyvirginiaInstance"
+    Name = var.tags
   }
 }
