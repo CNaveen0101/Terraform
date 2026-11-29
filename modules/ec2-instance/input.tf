@@ -10,10 +10,11 @@ variable "key_name" {
 description = "Value of Key Name"
 }
 
-variable "subnet_id" {
-description = "Value of Subnet id"
-}
 
 variable "vpc_security_group_ids" {
 description = "Value of Security group"
+}
+
+variable "Name" {
+description = "Name of the ec2 instance"
 }
