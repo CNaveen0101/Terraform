@@ -3,5 +3,5 @@ output "ec2_public_ip" {
 }
 
 output "ec2_instance_id" {
-  value = aws_instance.mystageinstance.instance.id
+  value = aws_instance.mystageinstance.id
 }
