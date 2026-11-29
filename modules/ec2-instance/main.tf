@@ -4,7 +4,7 @@ resource "aws_instance" "myrefinstance" {
   key_name = var.key_name
   vpc_security_group_ids = var.vpc_security_group_ids
 
-  tags = {
+  tags {
     Name = var.tags
   }
 }
